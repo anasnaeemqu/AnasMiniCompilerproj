@@ -1,0 +1,10 @@
+C:\Users\Salman Traders\source\repos\MiniCompiler\MiniCompiler\bin\Debug\MiniCompiler.exe.config
+C:\Users\Salman Traders\source\repos\MiniCompiler\MiniCompiler\bin\Debug\MiniCompiler.exe
+C:\Users\Salman Traders\source\repos\MiniCompiler\MiniCompiler\bin\Debug\MiniCompiler.pdb
+C:\Users\Salman Traders\source\repos\MiniCompiler\MiniCompiler\obj\Debug\MiniCompiler.csproj.AssemblyReference.cache
+C:\Users\Salman Traders\source\repos\MiniCompiler\MiniCompiler\obj\Debug\MiniCompiler.Form1.resources
+C:\Users\Salman Traders\source\repos\MiniCompiler\MiniCompiler\obj\Debug\MiniCompiler.Properties.Resources.resources
+C:\Users\Salman Traders\source\repos\MiniCompiler\MiniCompiler\obj\Debug\MiniCompiler.csproj.GenerateResource.cache
+C:\Users\Salman Traders\source\repos\MiniCompiler\MiniCompiler\obj\Debug\MiniCompiler.csproj.CoreCompileInputs.cache
+C:\Users\Salman Traders\source\repos\MiniCompiler\MiniCompiler\obj\Debug\MiniCompiler.exe
+C:\Users\Salman Traders\source\repos\MiniCompiler\MiniCompiler\obj\Debug\MiniCompiler.pdb
