@@ -4,7 +4,7 @@ A small C-to-intermediate-code translator with a Windows Forms front end, writte
 
 Built as the Complex Engineering Problem for **CS4301 – Compiler Construction** (KIET). The target program is a C bubble sort.
 
-![Main window](docs/ui-main-window.jpg)
+![Main window]( ui-main-window.jpg)
 
 ## What it does
 
@@ -32,7 +32,7 @@ See the roadmap below.
 
 | Start of the program | Middle of the program | End of the program |
 |---|---|---|
-| ![](docs/ui-main-window.jpg) | ![](docs/ui-middle-of-program.jpg) | ![](docs/ui-end-of-program.jpg) |
+| ![]( ui-main-window.jpg) | ![]( ui-middle-of-program.jpg) | ![]( ui-end-of-program.jpg) |
 
 ## How the code is organized
 
@@ -51,7 +51,7 @@ Key pieces in `Form1.cs`:
 
 | Compile handler | While-loop handling | Statement processing |
 |---|---|---|
-| ![](docs/code-btncompile-click.jpg) | ![](docs/code-while-loop-handling.jpg) | ![](docs/code-process-statement.jpg) |
+| ![]( code-btncompile-click.jpg) | ![]( code-while-loop-handling.jpg) | ![]( code-process-statement.jpg) |
 
 ## Getting started
 
